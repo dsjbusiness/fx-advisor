@@ -1,296 +1,296 @@
 {
- "as_of": "2026-11-23",
+ "as_of": "2026-11-30",
  "engine_version": "3.0",
  "window_sessions": 10,
  "windows": "non-overlapping",
  "pairs": {
   "EURPLN": {
-   "n_sessions": 7142,
+   "n_sessions": 7147,
    "period": [
-    "1999-12-22",
-    "2026-11-23"
+    "1999-12-29",
+    "2026-11-30"
    ],
    "sell": {
     "engine": {
-     "edge_bps_vs_dca": -4.68,
-     "sd_bps": 60.7,
+     "edge_bps_vs_dca": -5.04,
+     "sd_bps": 53.1,
      "n_windows": 689,
-     "t_stat": -2.03,
-     "ci90_lo": -8.48,
-     "ci90_hi": -0.88,
-     "hit_rate_pct": 53.1,
+     "t_stat": -2.49,
+     "ci90_lo": -8.37,
+     "ci90_hi": -1.71,
+     "hit_rate_pct": 51.1,
      "verdict": "no_edge"
     },
     "day1": {
-     "edge_bps_vs_dca": 0.98,
-     "sd_bps": 87.7,
+     "edge_bps_vs_dca": -1.99,
+     "sd_bps": 86.0,
      "n_windows": 689,
-     "t_stat": 0.29,
-     "ci90_lo": -4.51,
-     "ci90_hi": 6.48,
-     "hit_rate_pct": 54.0,
+     "t_stat": -0.61,
+     "ci90_lo": -7.38,
+     "ci90_hi": 3.4,
+     "hit_rate_pct": 51.2,
      "verdict": "no_edge"
     },
     "lastday": {
-     "edge_bps_vs_dca": 3.87,
-     "sd_bps": 88.5,
+     "edge_bps_vs_dca": -2.04,
+     "sd_bps": 84.3,
      "n_windows": 689,
-     "t_stat": 1.15,
-     "ci90_lo": -1.68,
-     "ci90_hi": 9.41,
-     "hit_rate_pct": 47.5,
+     "t_stat": -0.64,
+     "ci90_lo": -7.32,
+     "ci90_hi": 3.24,
+     "hit_rate_pct": 46.3,
      "verdict": "no_edge"
     },
-    "ceiling_bps": 86.3,
-    "sd_lump_bps": 156.7,
-    "sd_dca_bps": 87.8,
+    "ceiling_bps": 86.1,
+    "sd_lump_bps": 146.1,
+    "sd_dca_bps": 86.6,
     "recent": {
-     "edge_bps_vs_dca": -0.2,
-     "sd_bps": 18.0,
+     "edge_bps_vs_dca": 0.55,
+     "sd_bps": 26.0,
      "n_windows": 50,
-     "t_stat": -0.08,
-     "ci90_lo": -4.38,
-     "ci90_hi": 3.98,
-     "hit_rate_pct": 60.0,
+     "t_stat": 0.15,
+     "ci90_lo": -5.49,
+     "ci90_hi": 6.59,
+     "hit_rate_pct": 64.0,
      "verdict": "no_edge"
     }
    },
    "buy": {
     "engine": {
-     "edge_bps_vs_dca": -5.5,
-     "sd_bps": 49.6,
+     "edge_bps_vs_dca": -3.35,
+     "sd_bps": 41.3,
      "n_windows": 689,
-     "t_stat": -2.91,
-     "ci90_lo": -8.61,
-     "ci90_hi": -2.39,
-     "hit_rate_pct": 49.2,
+     "t_stat": -2.13,
+     "ci90_lo": -5.94,
+     "ci90_hi": -0.76,
+     "hit_rate_pct": 50.8,
      "verdict": "no_edge"
     },
     "day1": {
-     "edge_bps_vs_dca": -0.98,
-     "sd_bps": 87.7,
+     "edge_bps_vs_dca": 1.99,
+     "sd_bps": 86.0,
      "n_windows": 689,
-     "t_stat": -0.29,
-     "ci90_lo": -6.48,
-     "ci90_hi": 4.51,
-     "hit_rate_pct": 46.0,
+     "t_stat": 0.61,
+     "ci90_lo": -3.4,
+     "ci90_hi": 7.38,
+     "hit_rate_pct": 48.8,
      "verdict": "no_edge"
     },
     "lastday": {
-     "edge_bps_vs_dca": -3.87,
-     "sd_bps": 88.5,
+     "edge_bps_vs_dca": 2.04,
+     "sd_bps": 84.3,
      "n_windows": 689,
-     "t_stat": -1.15,
-     "ci90_lo": -9.41,
-     "ci90_hi": 1.68,
-     "hit_rate_pct": 52.5,
+     "t_stat": 0.64,
+     "ci90_lo": -3.24,
+     "ci90_hi": 7.32,
+     "hit_rate_pct": 53.7,
      "verdict": "no_edge"
     },
-    "ceiling_bps": 79.0,
-    "sd_lump_bps": 156.7,
-    "sd_dca_bps": 87.8,
+    "ceiling_bps": 80.7,
+    "sd_lump_bps": 146.1,
+    "sd_dca_bps": 86.6,
     "recent": {
-     "edge_bps_vs_dca": 2.17,
-     "sd_bps": 19.8,
+     "edge_bps_vs_dca": -2.29,
+     "sd_bps": 15.8,
      "n_windows": 50,
-     "t_stat": 0.77,
-     "ci90_lo": -2.45,
-     "ci90_hi": 6.78,
-     "hit_rate_pct": 62.0,
+     "t_stat": -1.02,
+     "ci90_lo": -5.97,
+     "ci90_hi": 1.39,
+     "hit_rate_pct": 54.0,
      "verdict": "no_edge"
     }
    }
   },
   "USDPLN": {
-   "n_sessions": 7142,
+   "n_sessions": 7147,
    "period": [
-    "1999-12-22",
-    "2026-11-23"
+    "1999-12-29",
+    "2026-11-30"
    ],
    "sell": {
     "engine": {
-     "edge_bps_vs_dca": -3.43,
-     "sd_bps": 71.3,
+     "edge_bps_vs_dca": -10.47,
+     "sd_bps": 83.6,
      "n_windows": 689,
-     "t_stat": -1.26,
-     "ci90_lo": -7.9,
-     "ci90_hi": 1.04,
-     "hit_rate_pct": 53.3,
+     "t_stat": -3.29,
+     "ci90_lo": -15.71,
+     "ci90_hi": -5.23,
+     "hit_rate_pct": 52.5,
      "verdict": "no_edge"
     },
     "day1": {
-     "edge_bps_vs_dca": 0.0,
-     "sd_bps": 134.8,
+     "edge_bps_vs_dca": -1.82,
+     "sd_bps": 138.0,
      "n_windows": 689,
-     "t_stat": 0.0,
-     "ci90_lo": -8.44,
-     "ci90_hi": 8.45,
-     "hit_rate_pct": 54.1,
+     "t_stat": -0.35,
+     "ci90_lo": -10.47,
+     "ci90_hi": 6.82,
+     "hit_rate_pct": 52.7,
      "verdict": "no_edge"
     },
     "lastday": {
-     "edge_bps_vs_dca": 6.35,
-     "sd_bps": 143.2,
+     "edge_bps_vs_dca": -1.83,
+     "sd_bps": 127.9,
      "n_windows": 689,
-     "t_stat": 1.16,
-     "ci90_lo": -2.62,
-     "ci90_hi": 15.32,
-     "hit_rate_pct": 50.5,
+     "t_stat": -0.38,
+     "ci90_lo": -9.85,
+     "ci90_hi": 6.18,
+     "hit_rate_pct": 47.5,
      "verdict": "no_edge"
     },
-    "ceiling_bps": 140.2,
-    "sd_lump_bps": 249.9,
-    "sd_dca_bps": 135.6,
+    "ceiling_bps": 140.3,
+    "sd_lump_bps": 232.7,
+    "sd_dca_bps": 139.8,
     "recent": {
-     "edge_bps_vs_dca": -9.67,
-     "sd_bps": 50.5,
+     "edge_bps_vs_dca": 7.59,
+     "sd_bps": 60.7,
      "n_windows": 50,
-     "t_stat": -1.35,
-     "ci90_lo": -21.41,
-     "ci90_hi": 2.08,
+     "t_stat": 0.88,
+     "ci90_lo": -6.54,
+     "ci90_hi": 21.72,
+     "hit_rate_pct": 66.0,
+     "verdict": "no_edge"
+    }
+   },
+   "buy": {
+    "engine": {
+     "edge_bps_vs_dca": -6.82,
+     "sd_bps": 71.7,
+     "n_windows": 689,
+     "t_stat": -2.5,
+     "ci90_lo": -11.32,
+     "ci90_hi": -2.33,
+     "hit_rate_pct": 52.1,
+     "verdict": "no_edge"
+    },
+    "day1": {
+     "edge_bps_vs_dca": 1.82,
+     "sd_bps": 138.0,
+     "n_windows": 689,
+     "t_stat": 0.35,
+     "ci90_lo": -6.82,
+     "ci90_hi": 10.47,
+     "hit_rate_pct": 47.3,
+     "verdict": "no_edge"
+    },
+    "lastday": {
+     "edge_bps_vs_dca": 1.83,
+     "sd_bps": 127.9,
+     "n_windows": 689,
+     "t_stat": 0.38,
+     "ci90_lo": -6.18,
+     "ci90_hi": 9.85,
+     "hit_rate_pct": 52.5,
+     "verdict": "no_edge"
+    },
+    "ceiling_bps": 134.3,
+    "sd_lump_bps": 232.7,
+    "sd_dca_bps": 139.8,
+    "recent": {
+     "edge_bps_vs_dca": -16.69,
+     "sd_bps": 54.0,
+     "n_windows": 50,
+     "t_stat": -2.18,
+     "ci90_lo": -29.26,
+     "ci90_hi": -4.12,
+     "hit_rate_pct": 52.0,
+     "verdict": "no_edge"
+    }
+   }
+  },
+  "EURUSD": {
+   "n_sessions": 7147,
+   "period": [
+    "1999-12-29",
+    "2026-11-30"
+   ],
+   "sell": {
+    "engine": {
+     "edge_bps_vs_dca": -5.76,
+     "sd_bps": 52.3,
+     "n_windows": 689,
+     "t_stat": -2.89,
+     "ci90_lo": -9.04,
+     "ci90_hi": -2.48,
+     "hit_rate_pct": 50.9,
+     "verdict": "no_edge"
+    },
+    "day1": {
+     "edge_bps_vs_dca": 0.32,
+     "sd_bps": 97.8,
+     "n_windows": 689,
+     "t_stat": 0.09,
+     "ci90_lo": -5.81,
+     "ci90_hi": 6.45,
+     "hit_rate_pct": 49.3,
+     "verdict": "no_edge"
+    },
+    "lastday": {
+     "edge_bps_vs_dca": 0.12,
+     "sd_bps": 94.7,
+     "n_windows": 689,
+     "t_stat": 0.03,
+     "ci90_lo": -5.82,
+     "ci90_hi": 6.05,
+     "hit_rate_pct": 51.2,
+     "verdict": "no_edge"
+    },
+    "ceiling_bps": 102.2,
+    "sd_lump_bps": 171.1,
+    "sd_dca_bps": 97.7,
+    "recent": {
+     "edge_bps_vs_dca": -13.97,
+     "sd_bps": 54.2,
+     "n_windows": 50,
+     "t_stat": -1.82,
+     "ci90_lo": -26.59,
+     "ci90_hi": -1.36,
      "hit_rate_pct": 52.0,
      "verdict": "no_edge"
     }
    },
    "buy": {
     "engine": {
-     "edge_bps_vs_dca": -8.93,
-     "sd_bps": 74.8,
+     "edge_bps_vs_dca": -7.09,
+     "sd_bps": 54.6,
      "n_windows": 689,
-     "t_stat": -3.14,
-     "ci90_lo": -13.62,
-     "ci90_hi": -4.25,
-     "hit_rate_pct": 49.5,
+     "t_stat": -3.41,
+     "ci90_lo": -10.51,
+     "ci90_hi": -3.67,
+     "hit_rate_pct": 50.8,
      "verdict": "no_edge"
     },
     "day1": {
-     "edge_bps_vs_dca": -0.0,
-     "sd_bps": 134.8,
+     "edge_bps_vs_dca": -0.32,
+     "sd_bps": 97.8,
      "n_windows": 689,
-     "t_stat": -0.0,
-     "ci90_lo": -8.45,
-     "ci90_hi": 8.44,
-     "hit_rate_pct": 45.9,
+     "t_stat": -0.09,
+     "ci90_lo": -6.45,
+     "ci90_hi": 5.81,
+     "hit_rate_pct": 50.4,
      "verdict": "no_edge"
     },
     "lastday": {
-     "edge_bps_vs_dca": -6.35,
-     "sd_bps": 143.2,
+     "edge_bps_vs_dca": -0.12,
+     "sd_bps": 94.7,
      "n_windows": 689,
-     "t_stat": -1.16,
-     "ci90_lo": -15.32,
-     "ci90_hi": 2.62,
-     "hit_rate_pct": 49.5,
+     "t_stat": -0.03,
+     "ci90_lo": -6.05,
+     "ci90_hi": 5.82,
+     "hit_rate_pct": 48.8,
      "verdict": "no_edge"
     },
-    "ceiling_bps": 134.4,
-    "sd_lump_bps": 249.9,
-    "sd_dca_bps": 135.6,
+    "ceiling_bps": 100.5,
+    "sd_lump_bps": 171.1,
+    "sd_dca_bps": 97.7,
     "recent": {
-     "edge_bps_vs_dca": 2.43,
-     "sd_bps": 42.3,
+     "edge_bps_vs_dca": 0.31,
+     "sd_bps": 38.7,
      "n_windows": 50,
-     "t_stat": 0.41,
-     "ci90_lo": -7.42,
-     "ci90_hi": 12.28,
-     "hit_rate_pct": 56.0,
-     "verdict": "no_edge"
-    }
-   }
-  },
-  "EURUSD": {
-   "n_sessions": 7142,
-   "period": [
-    "1999-12-22",
-    "2026-11-23"
-   ],
-   "sell": {
-    "engine": {
-     "edge_bps_vs_dca": -6.02,
-     "sd_bps": 55.4,
-     "n_windows": 689,
-     "t_stat": -2.85,
-     "ci90_lo": -9.49,
-     "ci90_hi": -2.55,
-     "hit_rate_pct": 52.4,
-     "verdict": "no_edge"
-    },
-    "day1": {
-     "edge_bps_vs_dca": 1.39,
-     "sd_bps": 98.2,
-     "n_windows": 689,
-     "t_stat": 0.37,
-     "ci90_lo": -4.76,
-     "ci90_hi": 7.55,
-     "hit_rate_pct": 49.9,
-     "verdict": "no_edge"
-    },
-    "lastday": {
-     "edge_bps_vs_dca": -1.97,
-     "sd_bps": 98.6,
-     "n_windows": 689,
-     "t_stat": -0.52,
-     "ci90_lo": -8.15,
-     "ci90_hi": 4.21,
-     "hit_rate_pct": 48.6,
-     "verdict": "no_edge"
-    },
-    "ceiling_bps": 102.2,
-    "sd_lump_bps": 177.2,
-    "sd_dca_bps": 98.1,
-    "recent": {
-     "edge_bps_vs_dca": 3.59,
-     "sd_bps": 35.0,
-     "n_windows": 50,
-     "t_stat": 0.73,
-     "ci90_lo": -4.55,
-     "ci90_hi": 11.74,
-     "hit_rate_pct": 62.0,
-     "verdict": "no_edge"
-    }
-   },
-   "buy": {
-    "engine": {
-     "edge_bps_vs_dca": -5.89,
-     "sd_bps": 51.1,
-     "n_windows": 689,
-     "t_stat": -3.02,
-     "ci90_lo": -9.09,
-     "ci90_hi": -2.69,
-     "hit_rate_pct": 51.1,
-     "verdict": "no_edge"
-    },
-    "day1": {
-     "edge_bps_vs_dca": -1.39,
-     "sd_bps": 98.2,
-     "n_windows": 689,
-     "t_stat": -0.37,
-     "ci90_lo": -7.55,
-     "ci90_hi": 4.76,
-     "hit_rate_pct": 49.9,
-     "verdict": "no_edge"
-    },
-    "lastday": {
-     "edge_bps_vs_dca": 1.97,
-     "sd_bps": 98.6,
-     "n_windows": 689,
-     "t_stat": 0.52,
-     "ci90_lo": -4.21,
-     "ci90_hi": 8.15,
-     "hit_rate_pct": 51.2,
-     "verdict": "no_edge"
-    },
-    "ceiling_bps": 100.7,
-    "sd_lump_bps": 177.2,
-    "sd_dca_bps": 98.1,
-    "recent": {
-     "edge_bps_vs_dca": -8.52,
-     "sd_bps": 43.2,
-     "n_windows": 50,
-     "t_stat": -1.39,
-     "ci90_lo": -18.58,
-     "ci90_hi": 1.53,
-     "hit_rate_pct": 48.0,
+     "t_stat": 0.06,
+     "ci90_lo": -8.7,
+     "ci90_hi": 9.31,
+     "hit_rate_pct": 54.0,
      "verdict": "no_edge"
     }
    }
