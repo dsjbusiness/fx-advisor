@@ -1886,5 +1886,20 @@
       "EURUSD": 1.0678
     },
     "positions_open": 0
+  },
+  {
+    "ts": "2026-12-24 20:07",
+    "data_date": "2026-12-24",
+    "p250": {
+      "EURPLN": 90.8,
+      "USDPLN": 97.2,
+      "EURUSD": 1.2
+    },
+    "rates": {
+      "EURPLN": 4.4243,
+      "USDPLN": 4.1368,
+      "EURUSD": 1.0695
+    },
+    "positions_open": 0
   }
 ]
