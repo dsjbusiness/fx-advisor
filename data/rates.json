@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-31",
+ "as_of": "2027-01-01",
  "rates": {
   "EUR": 2.75,
   "PLN": 3.75,
@@ -8,6 +8,6 @@
  "sources": {
   "EUR": "ECB DFR od 2026-12-23",
   "PLN": "config 2026-09-07",
-  "USD": "FRED DFF 2026-12-29"
+  "USD": "FRED DFF 2026-12-30"
  }
 }
